@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.rbreen983/stepthrough-directories-mcp",
+  "title": "Stepthrough directories: MCP servers, extensions, mobile apps, GPTs",
+  "description": "Submit MCP servers, AI agents, browser extensions, mobile apps and GPTs/skills to free directories.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ynteractive.com/content/mcp-servers",
+  "repository": {
+    "url": "https://github.com/rbreen983/stepthrough-directories-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ynteractive.com/directory/mcp"
+    }
+  ]
+}
