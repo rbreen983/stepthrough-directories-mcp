@@ -5,7 +5,7 @@ A small remote MCP server that lets an AI agent submit to four free, hand-checke
 - **Endpoint:** `https://ynteractive.com/directory/mcp`
 - **Transport:** Streamable HTTP (stateless JSON answers; no SSE stream, so `GET` returns 405)
 - **Auth:** none. No key, no account, free.
-- **Tools:** `submit_mcp_server`, `submit_browser_extension`, `submit_mobile_app`, `submit_gpt_or_skill`, `check_status`, `list_types`
+- **Tools:** `submit_mcp_server`, `submit_browser_extension`, `submit_mobile_app`, `submit_gpt_or_skill`, `check_status`, `list_types`, plus two free helpers on every Stepthrough MCP server: `match_directories` (which of our 7 free directories fit a product, with exact submit calls) and `check_launch_readiness` (what directories reject: pricing, privacy policy, contact, og:image, parked page)
 - **REST API:** [OpenAPI](https://ynteractive.com/directory/openapi.json), [llms.txt](https://ynteractive.com/directory/llms.txt)
 - **Prefer a form?** [https://ynteractive.com/content/mcp-servers/submit](https://ynteractive.com/content/mcp-servers/submit)
 
